@@ -31,7 +31,7 @@ less, cat, head, tail, wc, grep
 
 コースではRを使った解析を行います。Rの基本的な操作に慣れておいてください。
 
-習熟度の目安としては、Rコーステキストの　p47-69 をマスターすること。
+習熟度の目安としては、Rコーステキストの、　p47-66上まで、 は最低限マスターしておくこと。
 
 * [R入門（コーステキスト）](https://github.com/nibb-unix/gitc2016b-unixr/raw/master/documents/2_R.pdf) 
 
