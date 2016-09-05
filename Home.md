@@ -27,7 +27,7 @@ coming soon
 
 ### 練習問題・実戦演習
 
-* coming soon
+* [[exercises]]
 
 ### Errata
 * [[Errata]]
