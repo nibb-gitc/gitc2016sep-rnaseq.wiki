@@ -178,7 +178,7 @@ merged_asmフォルダー下にmerged.gtfファイルが作成された。
 less コマンドで確認
 
 ## Run cuffdiff
-GTFに記載の情報のみの解析なら、Run cufflinks, Run cuffmergeの部分はやる必要はない。
+merged.gtfに記載されたリストを元に集計させる。
 ```
 cuffdiff -p 4 merged.gtf -o 2D_vs_2D2L \
 ~/top_cuff/2D_rep1/accepted_hits.bam,~/top_cuff/2D_rep2/accepted_hits.bam,~/top_cuff/2D_rep3/accepted_hits.bam \
@@ -187,7 +187,7 @@ cuffdiff -p 4 merged.gtf -o 2D_vs_2D2L \
 
 2D_vs_2D2L ディレクトリに結果が出力されるので確認してみよう。
 
-
+（始めにあるGTFの記載に基づく解析なら、Run cufflinks, Run cuffmergeの部分はやる必要はない。）
 
 
 ## Explore the results
@@ -206,8 +206,11 @@ Excelのソート機能、フィルター機能を活用しよう。
 
 ### Q: Scatter plot やMA plotを書いてみよう
 
-### Q: テキスト　p.120を参考にスクリプトを用いてデータ抽出しよう
+### Q: テキスト　p.97を参考にスクリプトを用いてデータ抽出しよう
 
+
+おまけ
+今回のトレーニングコースはシェルスクリプトにはほとんど触れなかったが、以下参考として挙げておく。
 ### Q: 解析の自動化
 
 解析をできる限り自動化できるよう、シェルスクリプトを考えよう。
