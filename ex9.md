@@ -1,5 +1,3 @@
-（ex9は冊子体に含まれない）
-
 #ex9: de novo RNA-seq assembly using Trinity
 
 Trinity でRNA-seq readsをde novo assembling. 実戦演習２ [[case2]] でも使っているシーケンスデータを使って演習する。L1_R1.fastq　と　D1_R1.fastq　のRNA-seq reads をde novo アセンブルする。データの中身の説明については実戦演習２ [[case2]] のwiki pageを参照の事。
