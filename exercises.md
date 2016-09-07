@@ -7,9 +7,9 @@
 * [[ex5]] -- edgeR
 * [[ex6]] -- clustering and PCA
 * [[ex7]] -- read pre-processing
-* [[ex8]] -- bowtie mapping
-* [[ex9]] -- (opt) Trinity
-* [[ex10]] -- NGS biasics 復習問題集
+* [[ex8]] -- NGS基礎復習問題集
+* [[ex9]] -- (opt) Trinityによる de novo assembly
+
 
 ## 実戦演習
 
