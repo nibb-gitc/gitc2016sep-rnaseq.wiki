@@ -66,6 +66,7 @@ $cat ../../data/EX/practice2/IlluminaReads/L1_R1.fastq ../../data/EX/practice2/I
 ```
 Trinity --seqType fq --single all.fastq --CPU 4 --max_memory 10G > run_trinitity.log 2>&1  &
 ```
+* --CPU, --max_memory は実行するコンピュータの環境によって変更する。--CPUの引数の値を増やせば、計算に使うCPUが増え計算時間は短縮できる。ただし、今回の演習では、多数の受講生が同時に解析するので、決して4以上には増やさない事。
 
 Result: trinity_out_dir ディレクトリ以下。"Trinity.fasta" が最終的なアセンブル結果。
 
