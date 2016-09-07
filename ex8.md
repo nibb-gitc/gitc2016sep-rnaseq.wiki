@@ -180,7 +180,6 @@ $ sort –k 4,4nr sox6_tr1.gtf
 2,403bp
 ```
 $ awk ‘$3==”CDS”{sum+=($5-$4+1)} END{print sum}’ sox6_tr1.gtf
-
 ```
 ##### ex8-6-5)
 4種類
