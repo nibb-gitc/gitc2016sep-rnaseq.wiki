@@ -9,6 +9,7 @@
 * [[ex7]] -- read pre-processing
 * [[ex8]] -- bowtie mapping
 * [[ex9]] -- (opt) Trinity
+* [[ex10]] -- NGS biasics 復習問題集
 
 ## 実戦演習
 
