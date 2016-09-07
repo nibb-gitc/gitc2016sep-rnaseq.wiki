@@ -164,7 +164,7 @@ PAIRED,UNMAP,MUNMAP,READ2
 ### ex8-6)
 ##### ex8-6-1)
 ```
-$ grep ‘NM_001145811\.1’ sox6.gtf > sox6_tr1.gtf
+$ grep 'NM_001145811\.1' sox6.gtf > sox6_tr1.gtf
 ```
 「.」は正規表現で「任意の１文字」を表すので、それを打ち消して「.」という文字のみにマッチさせるために「.」の前に\（バックスラッシュ）をつけている。ただし、この場合はつけなくても結果は変わらない。
 ##### ex8-6-2)
@@ -179,10 +179,10 @@ $ sort –k 4,4nr sox6_tr1.gtf
 ##### ex8-6-4)
 2,403bp
 ```
-$ awk ‘$3==”CDS”{sum+=($5-$4+1)} END{print sum}’ sox6_tr1.gtf
+$ awk '$3=="CDS"{sum+=($5-$4+1)} END{print sum}' sox6_tr1.gtf
 ```
 ##### ex8-6-5)
 4種類
 ```
-$ awk ‘{print $16}’ sox6.gtf | sort –u | wc
+$ awk '{print $16}' sox6.gtf | sort –u | wc
 ```
