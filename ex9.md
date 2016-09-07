@@ -74,10 +74,14 @@ Result: trinity_out_dir ディレクトリ以下。（オプションで変更�
 tail -f run_trinitity.log
 ```
 
-### Quality assessment
+## Inspect results
 
-Trinityソフトウェアに含まれる　`TrinityStats.pl` でassembly statisticsをチェック。
+アセンブリの善し悪しを評価する為にはいくつかの指標がある。基本的なものでは、コンティグの数、総塩基数、平均長、N50など。
+
+1) コンティグの数がいくつあるか、UNIXのコマンドラインで調べよう。
+
+2) Trinityソフトウェアに含まれる　`TrinityStats.pl` でassembly 諸statisticsを計算。
 
 ```
-$TRINITY_HOME/util/TrinityStats.pl Trinity.fasta
+~/tools/tools/trinityrnaseq-2.2.0/util/TrinityStats.pl Trinity.fasta
 ```
