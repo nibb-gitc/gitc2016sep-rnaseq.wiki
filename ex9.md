@@ -23,37 +23,56 @@ TrinityはLinux上でのみ動作するので、本練習では、基生研のLi
 
 TrinityはLinux上でのみ動作するので、本練習では、基生研のLinuxクラスターコンピュータシステムである「bias4」にログインして練習する。
 
-bias4サーバ上に、今回のトレーニングコース受講生用の臨時アカウントを作製した。
+bias4サーバ上に、今回のトレーニングコース受講生用の臨時アカウントを作製してある。
 
 * user name: gitc
 * password: （配布用紙を参照の事）
 
-bias4サーバへ ssh ログインする。
+gitcのユーザー名でbias4サーバへ ssh ログインする。
 
 ```
 ssh gitc@bias4.nibb.ac.jp
 ```
 
+今回、全員の受講生がひとつのアカウントを共有するので、ファイルが乱立して混乱しないよう、以下のルールで各人専用のディレクトリを作製し、その下で解析を行う事。
+
+ルール：　~/users 以下に受講生各人が自分のlast nameのディレクトリを作製し、その下で解析を行う。
+
+例、名前が徳川家康の場合、
+
+```
+cd users
+mkdir tokugawa
+cd tokugawa
+```
+
 ### Input readsの準備
 
-L1_R1.fastq　と　D1_R1.fastq　をひとつのファイルにまとめる。
+自分専用のディレクトリにいる事を確認。
 
-```
-$cat *.fastq > left_all.fq
-```
-
-Run Trinity
-(example)
 ```sh
-# prepare input reads
-$ cat *.R1.fastq > left_all.fq
-$ cat *.R2.fastq > right_all.fq
-
-# Run Trinity
-$ Trinity --seqType fq --left left_all.fq --right right_all.fq 
-          --CPU 8 --max_memory 20G
+$pwd
+/home/gitc/users/tokugawa
 ```
-Result: ''Trinity.fasta''
+
+L1_R1.fastq　と　D1_R1.fastq　をひとつのファイル（ファイル名：all.fastq）にまとめる。
+
+```bash
+$cat ../../data/EX/practice2/IlluminaReads/L1_R1.fastq ../../data/EX/practice2/IlluminaReads/D1_R1.fastq > all.fastq
+```
+
+## Run Trinity
+
+```
+Trinity --seqType fq --single all.fastq --CPU 4 --max_memory 10G > run_trinitity.log 2>&1  &
+```
+
+Result: trinity_out_dir ディレクトリ以下。（オプションで変更できる）
+
+標準出力とエラー出力 は　run_trinitity.log　に出力される。実行中に左記ログファイルの記録を追いかけながら見る為には tail -f を使う。
+```
+tail -f run_trinitity.log
+```
 
 ### Quality assessment
 
