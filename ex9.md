@@ -10,7 +10,7 @@ TrinityはLinux上でのみ動作するので、本練習では、基生研のLi
 
 ### Software
 本解析に必要なソフトウェアは以下の通り。すべてbias4にインストール済みで、さらにパスが通してある。
-* Trinity (インストール場所： ~/tools/tools/trinityrnaseq-2.2.0)
+* Trinity (インストール場所： ~/tools/trinityrnaseq-2.2.0)
 
 ### Data
 
