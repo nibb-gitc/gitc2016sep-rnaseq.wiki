@@ -67,7 +67,7 @@ $cat ../../data/EX/practice2/IlluminaReads/L1_R1.fastq ../../data/EX/practice2/I
 Trinity --seqType fq --single all.fastq --CPU 4 --max_memory 10G > run_trinitity.log 2>&1  &
 ```
 
-Result: trinity_out_dir ディレクトリ以下。（オプションで変更できる）
+Result: trinity_out_dir ディレクトリ以下。"Trinity.fasta" が最終的なアセンブル結果。
 
 標準出力とエラー出力 は　run_trinitity.log　に出力される。実行中に左記ログファイルの記録を追いかけながら見る為には tail -f を使う。
 ```
@@ -84,4 +84,43 @@ tail -f run_trinitity.log
 
 ```
 ~/tools/tools/trinityrnaseq-2.2.0/util/TrinityStats.pl Trinity.fasta
+```
+
+結果例
+```
+################################
+## Counts of transcripts, etc.
+################################
+Total trinity 'genes': 	30066
+Total trinity transcripts:     	33454
+Percent GC: 43.07
+
+########################################
+Stats based on ALL transcript contigs:
+########################################
+
+       	Contig N10: 2321
+       	Contig N20: 1767
+       	Contig N30: 1467
+       	Contig N40: 1232
+       	Contig N50: 1026
+
+       	Median contig length: 482
+       	Average contig: 708.33
+       	Total assembled bases: 23696544
+
+
+#####################################################
+## Stats based on ONLY LONGEST ISOFORM per 'GENE':
+#####################################################
+
+       	Contig N10: 2203
+       	Contig N20: 1710
+       	Contig N30: 1422
+       	Contig N40: 1188
+       	Contig N50: 979
+
+       	Median contig length: 453.5
+       	Average contig: 676.55
+       	Total assembled bases: 20341220
 ```
