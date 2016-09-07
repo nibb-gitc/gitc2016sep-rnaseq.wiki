@@ -1,15 +1,42 @@
-尾納さんへ、このページは未完成です！まだ印刷しないで。
+（ex9は冊子体に含まれない）
 
-#ex9 
+#ex9: de novo RNA-seq assembly using Trinity
 
-## de novo RNA-seq assembly using Trinity
+Trinity でRNA-seq readsをde novo assembling. 実戦演習２ [[case2]] でも使っているシーケンスデータを使って演習する。L1_R1.fastq　と　D1_R1.fastq　のRNA-seq reads をde novo アセンブルする。データの中身の説明については実戦演習２ [[case2]] のwiki pageを参照の事。
 
+TrinityはLinux上でのみ動作するので、本練習では、基生研のLinuxクラスターコンピュータシステムである、bias4にログインして練習する。
 
-Trinity でRNA-seq readsをde novo assembling.
+## Set up
 
-(注：TrinityはLinux上でしか稼働しないので、本講習ではskipする。)
+### Software
+本解析に必要なソフトウェアは以下の通り。すべてbias4にインストール済みで、さらにパスが通してある。
+* Trinity (インストール場所： ~/tools/tools/trinityrnaseq-2.2.0)
+
+### Data
+
+実戦演習2のデータを使う。
+
+* ~/data/EX/practice2/D1_R1.fastq
+* ~/data/EX/practice2/L1_R1.fastq
+
+### 準備
+
+TrinityはLinux上でのみ動作するので、本練習では、基生研のLinuxクラスターコンピュータシステムである「bias4」にログインして練習する。
+
+bias4サーバ上に、今回のトレーニングコース受講生用の臨時アカウントを作製した。
+
+* user name: gitc
+* password: （配布用紙を参照の事）
+
+bias4サーバへ ssh ログインする。
+
+```
+ssh gitc@bias4.nibb.ac.jp
+```
 
 ### Input readsの準備
+
+L1_R1.fastq　と　D1_R1.fastq　をひとつのファイルにまとめる。
 
 ```
 $cat *.fastq > left_all.fq
