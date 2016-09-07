@@ -67,9 +67,9 @@ Paired readでのcutadaptでは、
 ~~~
 
 
-## ex7-2
+## おまけ（参考）　ex7-2
 
-スクリプトで連続的にcutadaptにかけてみよう
+シェルスクリプトで連続的にcutadaptにかけてみよう
 
 例）
 ```bash
