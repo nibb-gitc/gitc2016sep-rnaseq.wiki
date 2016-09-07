@@ -98,7 +98,8 @@ $ wc etec_bowtie2.sam etec_bowtie2_single.sam
 $ head -20 etec_bowtie2.sam etec_bowtie2_single.sam
 ```
 headで先頭20行を表示した結果から、etec_bowtie2.sam (以下pairedと呼ぶ)と、
-etec_bowtue2_single.sam (以下singleと呼ぶ)との間に以下のような違いが観察される。<br>
+etec_bowtue2_single.sam (以下singleと呼ぶ)との間に以下のような違いが観察される。
+
 (a) ヘッダ行は@PG行のCL（コマンドライン）のみが異なり、あとは同じ。
 
 (b) 1カラム目のリード配列名が、pairedでは各リードにつき2行続けて出力されるのに対して、singleでは1行ずつしか出力されていない。pairedでは2つのファイルが同時に読み込まれ、対応するリードが対として扱われているのに対して、singleでは各ファイルが独立なものとして順次処理されている。
