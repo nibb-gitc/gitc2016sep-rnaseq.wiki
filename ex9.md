@@ -29,7 +29,7 @@ bias4サーバ上に、今回のトレーニングコース受講生用の臨時
 gitcのユーザー名でbias4サーバへ ssh ログインする。
 
 ```
-ssh gitc@bias4.nibb.ac.jp
+$ ssh gitc@bias4.nibb.ac.jp
 ```
 
 今回、全員の受講生がひとつのアカウントを共有するので、ファイルが乱立して混乱しないよう、以下のルールで各人専用のディレクトリを作製し、その下で解析を行う事。
@@ -39,9 +39,9 @@ ssh gitc@bias4.nibb.ac.jp
 例、名前が徳川家康の場合、
 
 ```
-cd users
-mkdir tokugawa
-cd tokugawa
+$ cd users
+$ mkdir tokugawa
+$ cd tokugawa
 ```
 
 ### Input readsの準備
@@ -49,20 +49,20 @@ cd tokugawa
 自分専用のディレクトリにいる事を確認。
 
 ```sh
-$pwd
+$ pwd
 /home/gitc/users/tokugawa
 ```
 
 L1_R1.fastq　と　D1_R1.fastq　をひとつのファイル（ファイル名：all.fastq）にまとめる。
 
 ```bash
-$cat ../../data/EX/practice2/IlluminaReads/L1_R1.fastq ../../data/EX/practice2/IlluminaReads/D1_R1.fastq > all.fastq
+$ cat ../../data/EX/practice2/IlluminaReads/L1_R1.fastq ../../data/EX/practice2/IlluminaReads/D1_R1.fastq > all.fastq
 ```
 
 ## Run Trinity
 
 ```
-Trinity --seqType fq --single all.fastq --CPU 4 --max_memory 10G > run_trinitity.log 2>&1  &
+$ Trinity --seqType fq --single all.fastq --CPU 4 --max_memory 10G > run_trinitity.log 2>&1  &
 ```
 * --CPU, --max_memory は実行するコンピュータの環境によって変更する。--CPUの引数の値を増やせば、計算に使うCPUが増え計算時間は短縮できる。ただし、今回の演習では、多数の受講生が同時に解析するので、決して4以上には増やさない事。ちなみにこの条件で、計算に約1時間かかる。
 
@@ -70,7 +70,7 @@ Result: trinity_out_dir ディレクトリ以下。"Trinity.fasta" が最終的�
 
 標準出力とエラー出力 は　run_trinitity.log　に出力される。実行中に左記ログファイルの記録を追いかけながら見る為には tail -f を使う。
 ```
-tail -f run_trinitity.log
+$ tail -f run_trinitity.log
 ```
 
 ## Inspect results
@@ -82,7 +82,7 @@ tail -f run_trinitity.log
 2) Trinityソフトウェアに含まれる　`TrinityStats.pl` でassembly 諸statisticsを計算。
 
 ```
-~/tools/tools/trinityrnaseq-2.2.0/util/TrinityStats.pl Trinity.fasta
+$ ~/tools/tools/trinityrnaseq-2.2.0/util/TrinityStats.pl Trinity.fasta
 ```
 
 結果例
