@@ -1,3 +1,10 @@
 ## IGV
 #### BLAT検索が用意されているゲノムに対してしかできない
 IGVに付いているBLATはUCSCのBLATサーバに問い合わせをしているので、UCSCにあるゲノムに対してしか検索できない。Web BLATサーバを自前で用意すれば (http://genome.ucsc.edu/goldenPath/help/blatSpec.html) 自前のゲノムに対して検索できる（View > Preferences > Advanced にBLATサーバの設定がある）。 https://github.com/igvteam/igv/issues/296 にあるように、ローカルBLAT（コマンド）を使う機能付与を検討してくれそうなので、アップグレードに期待しましょう
+
+#### マップされたリードに全体につけられた色の意味
+色の意味は、右クリックで表示されれる Color alignments by を変えることによって編濃くできる。insert sizeやpair orientationが選ばれているときは、pairのアライメントの整合性がとれていないリード対に対して色がつく。その説明は insert sizeは
+http://software.broadinstitute.org/software/igv/interpreting_insert_size
+pair orientation は http://software.broadinstitute.org/software/igv/interpreting_pair_orientations にある。
+ただし、insert sizeの色は、マニュアルでは現職に近い赤と青で示されているが、実際には茶色と濃い紺色で表示されているようである。
+また、pair orientationが異常である場合、相手方のリードが近傍にマップされていないことが多いため、見かけ上片側しかマップされていないように見えるが、ポップアップで表示される Mate is mapped 以下を見ると、相手方がマップされた位置と向きが確認できる。
