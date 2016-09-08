@@ -7,4 +7,4 @@ IGVに付いているBLATはUCSCのBLATサーバに問い合わせをしてい�
 http://software.broadinstitute.org/software/igv/interpreting_insert_size に、
 pair orientation については http://software.broadinstitute.org/software/igv/interpreting_pair_orientations にある。
 ただし、insert sizeの色は、マニュアルでは原色に近い赤と青で示されているが、実際には茶色と濃い紺色で表示されているようである。
-また、pair orientationが異常である場合、相手方のリードが近傍にマップされていないことが多いため、見かけ上片側しかマップされていないように見えるが、ポップアップで表示される Mate is mapped 以下を見ると、相手方がマップされた位置と向きが確認できる。
+また、pair orientationが異常である場合、相手方のリードが近傍にマップされていないことが多いため、見かけ上片側しかマップされていないように見えるが、ポップアップで表示される情報の Mate is mapped 以下を見ると、相手方リードがマップされた位置と向きを確認できる。
