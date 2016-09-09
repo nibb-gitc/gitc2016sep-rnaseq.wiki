@@ -11,7 +11,11 @@ pair orientation については http://software.broadinstitute.org/software/igv
 ## R
 #### ex3:でのデータインポートで read.delim の代わりに read.table を使うとヘッダ行が解釈されない
 arab2.txt の一行目、列名が入っている行は、「#」から始まっている。
-read.table, read.delim, read.csv etc.. には、コメント行を指定できるオプション comment.char があるが、
+* read.table
+* read.delim
+* read.csv
+
+等には、コメント行を指定できるオプション comment.char があるが、
 read.table のみデフォルトが「#」である。（他は指定なし）
 なので、read.table で arab2.txt を読もうとすると一行目は強制的にコメントとみなされスキップされる。
 これを避けるには、
