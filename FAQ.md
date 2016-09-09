@@ -7,3 +7,16 @@ IGVに付いているBLATはUCSCのBLATサーバに問い合わせをしてい�
 http://software.broadinstitute.org/software/igv/interpreting_insert_size に、
 pair orientation については http://software.broadinstitute.org/software/igv/interpreting_pair_orientations にある。
 ただし、insert sizeの色は、マニュアルでは原色に近い赤と青で示されているが、実際にはくすんだ色（茶色と濃い紺色）で表示されているようである。また、pair orientationが異常である場合、相手方のリードが近傍にマップされていないことが多いため、見かけ上片側しかマップされていないように見えるが、ポップアップで表示される情報の Mate is mapped 以下を見ると、相手方リードがマップされた位置と向きを確認できる。
+
+## R
+#### ex3:でのデータインポートで read.delim の代わりに read.table を使うとヘッダ行が解釈されない
+arab2.txt の一行目、列名が入っている行は、「#」から始まっている。
+read.table, read.delim, read.csv etc.. には、コメント行を指定できるオプション comment.char があるが、
+read.table のみデフォルトが「#」である。（他は指定なし）
+なので、read.table で arab2.txt を読もうとすると一行目は強制的にコメントとみなされスキップされる。
+これを避けるには、
+```
+dat <- read.table("arab2.txt", row.names=1, header=T, sep="\t", comment.char="")
+```
+として、comment.char を無効にする。
+ヘルプ検索に「read.table」と入れて確認してみてください
