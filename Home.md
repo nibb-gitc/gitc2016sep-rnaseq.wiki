@@ -23,7 +23,7 @@
 
 * [NGS 基本フォーマット・基本ツールの復習](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/2-NGS_format_tools.pdf)
 
-* NGS 基本ツール：IGV
+* [NGS 基本ツール：IGV](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/3-IGV.pdf.pdf)
 
 * 統計学入門
 
