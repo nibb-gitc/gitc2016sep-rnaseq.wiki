@@ -28,8 +28,6 @@
 * [RNA-seq：トランスクリプトベース](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/7-RNAseq_transcript.pdf)
 * [多変量解析](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/8-multivariate.pdf)
 
-以下の補足資料は環境を整える際に参考になるでしょう。
-coming soon
 
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信准教授まで (shige@nibb.ac.jp) 
@@ -39,7 +37,9 @@ coming soon
 * [[exercises]]
 
 ### Errata
+
 * [[Errata]]
+
 テキストの修正個所が見つかればここに記します。練習問題はwikiを直接修正します。
 
 ## 参考
@@ -48,6 +48,10 @@ coming soon
 
   * [NIBB GI トレーニングコース 2016秋 準備編](https://github.com/nibb-unix/gitc2016b-unixr/wiki)
 
+UNIX 環境の構築に関する資料
+
+  * [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_osx.pdf)
+  * [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/unix_env_windows.pdf)
 
 ### Web links
 
