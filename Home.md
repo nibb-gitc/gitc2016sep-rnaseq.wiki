@@ -21,7 +21,7 @@
 
 * [RNA-seq 入門 概論](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/1-overview.pdf)
 
-* NGS 基本フォーマット・基本ツールの復習
+* [NGS 基本フォーマット・基本ツールの復習](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/2-NGS_format_tools.pdf)
 
 * NGS 基本ツール：IGV
 
