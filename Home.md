@@ -19,7 +19,7 @@
 
 カラー版 PDF
 
-* [1-overview](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/1-overview.pdf)
+* [RNA-seq 入門 概論](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/1-overview.pdf)
 
 * NGS 基本フォーマット・基本ツールの復習
 
