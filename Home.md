@@ -25,17 +25,15 @@
 
 * [NGS 基本ツール：IGV](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/3-IGV.pdf.pdf)
 
-* 統計学入門
+* [統計学入門](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/4-statistics.pdf)
 
-* RNA-seq の解析パイプライン：基礎
+* [RNA-seq の解析パイプライン：基礎](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/5-RNAseq_basic.pdf)
 
-* RNA-seq：ゲノムベース
+* [RNA-seq：ゲノムベース](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/6-RNAseq_genome.pdf)
 
-* RNA-seq：トランスクリプトベース
+* [RNA-seq：トランスクリプトベース](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/7-RNAseq_transcript.pdf)
 
-* 多変量解析
-
-coming soon
+* [多変量解析](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/8-multivariate.pdf)
 
 以下の補足資料は環境を整える際に参考になるでしょう。
 coming soon
