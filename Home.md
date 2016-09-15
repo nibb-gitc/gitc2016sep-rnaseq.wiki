@@ -20,19 +20,12 @@
 カラー版 PDF
 
 * [RNA-seq 入門 概論](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/1-overview.pdf)
-
 * [NGS 基本フォーマット・基本ツールの復習](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/2-NGS_format_tools.pdf)
-
 * [NGS 基本ツール：IGV](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/3-IGV.pdf.pdf)
-
 * [統計学入門](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/4-statistics.pdf)
-
 * [RNA-seq の解析パイプライン：基礎](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/5-RNAseq_basic.pdf)
-
 * [RNA-seq：ゲノムベース](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/6-RNAseq_genome.pdf)
-
 * [RNA-seq：トランスクリプトベース](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/7-RNAseq_transcript.pdf)
-
 * [多変量解析](https://github.com/nibb-gitc/gitc2016sep-rnaseq/blob/master/documents/8-multivariate.pdf)
 
 以下の補足資料は環境を整える際に参考になるでしょう。
